@@ -234,3 +234,25 @@ article .builder h2{font-size:28px;margin:0 0 10px}
 .comm .more{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-dk);text-decoration:none;margin:0 0 6px}
 .comm .more:hover{color:var(--brass)}
 .checked{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+/* best-of guides: hero photo, numbered picks, photo figures (round 2, Dec 2026) */
+.phero{position:relative;margin:0;background:var(--abyss)}
+.phero img{display:block;width:100%;height:min(108vw,600px);object-fit:cover}
+.phero::before{content:"";position:absolute;z-index:1;top:0;left:0;right:0;height:96px;background:linear-gradient(180deg,rgba(6,22,31,.8),rgba(6,22,31,.35) 55%,rgba(6,22,31,0));pointer-events:none}
+.phero figcaption{position:absolute;z-index:2;top:10px;right:16px;left:16px;text-align:right;font-size:10px;line-height:1.5;letter-spacing:.03em;color:rgba(255,255,255,.82);text-shadow:0 1px 3px rgba(0,0,0,.85)}
+.phero figcaption .cap{display:block;font-family:var(--serif);font-style:italic;font-size:14px;letter-spacing:0;color:#fff}
+.phero figcaption a{color:inherit;text-decoration-color:rgba(255,255,255,.5)}
+.phero + .s-ivory-in .answer{margin-top:-58px}
+.pick{border-top:1px solid var(--line);padding:30px 0 6px;margin-top:8px}
+.pick h2{display:flex;gap:14px;align-items:baseline;font-size:28px;line-height:1.15;margin:0 0 10px}
+.pick h2 .n{flex:none;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.16em;color:var(--brass-dk);border:1px solid var(--line);padding:4px 7px;transform:translateY(-4px)}
+.pfacts{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--brass-dk);font-weight:600;line-height:1.8;margin:0 0 16px}
+.pfacts b{color:var(--lake);font-weight:600}
+table.ctable td,table.ctable th{overflow-wrap:normal;word-break:normal;hyphens:none}
+table.ctable td:first-child{width:36%;font-weight:500}
+h2.grp{font-size:15px;font-family:var(--sans);font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--slate);margin:38px 0 4px}
+.pic{margin:4px 0 20px}
+.pic img{display:block;width:100%;height:auto;box-shadow:0 22px 40px -28px rgba(6,22,31,.55)}
+.pic figcaption{font-size:12.5px;color:var(--muted);margin-top:9px;line-height:1.5;font-style:italic;font-family:var(--serif);font-size:15px}
+.pic figcaption span{display:block;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.02em;color:#7b8790}
+.pic figcaption a{color:inherit}
+@media (min-width:760px){.phero img{height:clamp(380px,40vw,560px)}.pic.portrait{max-width:440px}.pick h2{font-size:32px}}
