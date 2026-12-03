@@ -1,0 +1,35 @@
+/* Lead form for keoweewaterfronthomes.com. Complements site assets/style.css.
+   Designed for the dark .cta band at the end of articles and the homepage. */
+.kw-lead{text-align:left}
+.kw-lead h2,.kw-lead .wrap>p{text-align:center}
+.kw-hint,.kw-fallback{text-align:left}
+.kw-lead-form{margin-top:22px;text-align:left}
+.kw-lead-form label{color:var(--brass-lt)}
+.kw-lead-form input,.kw-lead-form select,.kw-lead-form textarea{
+  background:rgba(255,255,255,.96);color:var(--ink);border-color:rgba(179,146,90,.45)
+}
+.kw-lead-form textarea{min-height:90px}
+.kw-hint{font-size:13px;color:#9db0bb;margin:-6px 0 0}
+.kw-opt{text-transform:none;letter-spacing:normal;font-weight:400;color:#9db0bb}
+.kw-lead-form label.kw-check{
+  display:flex;gap:12px;align-items:flex-start;text-transform:none;letter-spacing:normal;
+  font-size:13px;line-height:1.55;color:#c8d6dd;font-weight:400
+}
+.kw-lead-form label.kw-check input{width:24px;height:24px;min-width:24px;margin:2px 0 0;accent-color:var(--brass)}
+.kw-status{margin:0;padding:12px 14px;border-left:3px solid var(--brass);background:rgba(179,146,90,.12);color:#fff;font-size:16px;line-height:1.5}
+.kw-status.err{border-color:#e08a7a}
+.kw-fallback{margin:8px 0 0;font-size:15px;color:#c8d6dd}
+.kw-fallback a{color:var(--brass-lt)}
+.kw-lead-form button[disabled]{opacity:.6;cursor:progress}
+.kw-lead-form.done .form-actions,
+.kw-lead-form.done > label,
+.kw-lead-form.done .kw-hint,
+.kw-lead-form.done .hp{display:none}
+.kw-lead .form-actions{margin-top:6px;justify-content:center}
+.kw-lead .form-actions .btn{flex:1 1 150px}
+@media (min-width:700px){
+  .kw-lead-form{max-width:560px;margin-left:auto;margin-right:auto}
+}
+
+/* Valuation page: form still sits in the dark CTA band; intro stays on the ivory article. */
+.kw-page .lead{margin-top:8px}
