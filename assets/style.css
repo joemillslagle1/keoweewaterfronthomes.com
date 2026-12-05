@@ -47,6 +47,8 @@ h1 em{display:block;font-style:italic;color:var(--brass-lt)}
 .btn.primary:hover{background:linear-gradient(180deg,#ecdaab,#c4a266);color:#08212e}
 .btn.ghost{border-color:var(--brass);color:var(--brass-lt);background:transparent}
 .btn.ghost:hover{background:rgba(179,146,90,.14);color:#fff}
+.hero .btns{flex-wrap:nowrap}
+.hero .btns .btn{min-width:0;text-wrap:balance}
 .idline{font-size:12px;letter-spacing:.03em;color:#a9bbc6;margin:20px 0 0;line-height:1.55}
 /* facts band */
 .band{background:var(--deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:#fff}
