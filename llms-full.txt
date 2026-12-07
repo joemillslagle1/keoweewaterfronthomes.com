@@ -747,7 +747,7 @@ Sources: SC Department of Agriculture: Sorrells Christmas Tree Farm (address, ho
 URL: https://keoweewaterfronthomes.com/lake-keowee-in-winter/
 Updated: 2026-12-07
 
-Winters on Lake Keowee are mild: NOAA normals at nearby Clemson are 55.9°F highs and 34.4°F lows in December and 53.4°F and 32.5°F in January, with under an inch of snow a month. The lake level barely moves, since Duke Energy typically holds it between 794.6 and 799.5 feet. Marinas and some campgrounds switch to winter hours, and Oconee County's 4% legal-residence filing window runs January 1 to 15.
+Winters on Lake Keowee are mild: NOAA normals at nearby Clemson are 55.9°F highs and 34.4°F lows in December and 53.4°F and 32.5°F in January, with under an inch of snow a month. The lake level barely moves, since Duke Energy's normal operating range for the lake is 796 to 800 feet. Marinas and some campgrounds switch to winter hours, and Oconee County's 4% legal-residence filing window runs January 1 to 15.
 
 Q: How cold does Lake Keowee get in winter?
 A: Not very, by northern standards. NOAA's 1991-2020 normals for nearby Clemson show average lows of 32.5 to 34.6°F and average highs of 53.4 to 57.1°F from December through February. January is the coldest month.
@@ -756,7 +756,7 @@ Q: Does it snow at Lake Keowee?
 A: A little. NOAA normals for the Clemson University station show 0.3 inches of snow in December and 0.8 inches in each of January and February.
 
 Q: Is Lake Keowee lowered in the winter?
-A: The lake stays in a narrow band year-round. Duke Energy typically operates it between 794.6 and 799.5 feet, with full pond at 800 feet, and daily changes average less than a foot, according to the 2016 FERC license order. Check Duke Energy's lake levels page for today's reading.
+A: The lake stays in a narrow band year-round. Duke Energy's normal operating range for the lake is 796 to 800 feet, with full pond at 800 feet, and daily changes average less than a foot, according to the 2016 FERC license order. Check Duke Energy's lake levels page for today's reading.
 
 Q: Are Lake Keowee marinas open in winter?
 A: Yes, on shorter hours. Sunset Marina is open 9 AM to 5 PM daily from September through April, weather permitting. Keowee Shores Grill at Keowee Marina keeps seasonal hours, so call ahead.
