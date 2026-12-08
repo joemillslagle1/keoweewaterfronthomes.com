@@ -280,3 +280,23 @@ h2.grp{font-size:15px;font-family:var(--sans);font-weight:600;letter-spacing:.2e
 @media (min-width:640px){
   .search-filters{grid-template-columns:repeat(3,1fr);max-width:560px}
 }
+
+/* Instagram link: header icon, footer link, homepage follow card */
+.ig-link{color:var(--brass-lt);text-decoration:none;display:inline-flex;align-items:center}
+.ig-link svg{display:block;width:24px;height:24px;flex:none}
+.ig-link:hover{color:#fff}
+.top .in .ig-top{margin-left:auto;margin-right:4px;width:40px;height:44px;justify-content:center;flex:none}
+footer .ig-foot{gap:9px;padding:6px 0;color:var(--brass-lt)}
+.menu nav a.ig-menu{display:flex;align-items:center;gap:10px;color:var(--brass-lt)}
+.menu nav a.ig-menu svg{width:20px;height:20px}
+@media (min-width:430px){.menu nav a.ig-menu{display:none}}
+@media (max-width:429px){.top .in .ig-top{display:none}}
+footer .ig-foot svg{width:20px;height:20px}
+.ig-sec{padding-top:54px;padding-bottom:54px}
+.ig-card{max-width:520px;margin:0 auto;padding:34px 22px 30px;text-align:center;background:var(--deep) radial-gradient(120% 90% at 50% 0,#14405a 0,var(--deep) 72%);color:#e1eaee;border-top:2px solid var(--brass);box-shadow:0 18px 40px -26px rgba(11,39,54,.5)}
+.ig-card-icon{display:inline-flex;width:54px;height:54px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;color:var(--brass-lt);margin:0 0 16px}
+.ig-card-icon svg{width:28px;height:28px}
+.ig-card h2{color:#fff;font-size:clamp(28px,7vw,38px);line-height:1.15;margin:0 0 12px}
+.ig-card p{color:#c8d6dd;max-width:30em;margin:0 auto 22px;font-size:16px}
+.ig-card .btns{justify-content:center}
+.ig-card .btn{flex:0 1 300px}
