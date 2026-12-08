@@ -300,3 +300,16 @@ footer .ig-foot svg{width:20px;height:20px}
 .ig-card p{color:#c8d6dd;max-width:30em;margin:0 auto 22px;font-size:16px}
 .ig-card .btns{justify-content:center}
 .ig-card .btn{flex:0 1 300px}
+
+/* Homepage Instagram reel embeds (lazy-loaded embed.js) */
+.ig-embeds{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;max-width:440px;margin:32px auto 0}
+.ig-embed{min-width:0}
+.ig-embeds blockquote.instagram-media{background:#fff!important;border:0!important;border-radius:3px!important;box-shadow:0 1px 10px 0 rgba(0,0,0,.15)!important;margin:0!important;padding:0!important;min-width:0!important;max-width:100%!important;width:100%!important}
+.ig-embeds iframe.instagram-media{margin:0!important;min-width:0!important;max-width:100%!important;width:100%!important}
+.ig-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:300px;padding:28px 20px;text-align:center;text-decoration:none;background:var(--ivory);color:var(--ink);border-top:2px solid var(--brass)}
+.ig-fallback-kicker{font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--brass-dk);font-weight:500}
+.ig-fallback-title{font-family:var(--serif);font-size:26px;line-height:1.2;color:var(--ink)}
+.ig-fallback-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;margin-top:6px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-lt);background:var(--deep)}
+@media (min-width:1000px){
+.ig-embeds{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:1040px;margin-top:40px}
+}
