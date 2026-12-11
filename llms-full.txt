@@ -54,7 +54,7 @@ Sources: Duke Energy: Keowee-Toxaway Shoreline Management Guidelines (PDF, dated
 URL: https://keoweewaterfronthomes.com/lake-keowee-golf-course-homes/
 Updated: 2026-12-11
 
-Lake Keowee has three golf community groups: The Cliffs at Keowee (Vineyards, Falls and Springs, one membership across seven Cliffs communities), Old Edwards Reserve in Sunset, and Keowee Key in Salem. At Keowee Key, the 2026 schedule lists golf at $30 for 18 holes for a full member. The Reserve does not publish its fees. Cliffs membership figures are available on request through the contact form on this site.
+Lake Keowee has three golf community groups: The Cliffs at Keowee (Vineyards, Falls and Springs, one membership across seven Cliffs communities), Old Edwards Reserve in Sunset, and Keowee Key in Salem. At Keowee Key, the 2026 schedule lists golf at $30 for 18 holes for a full member. The Reserve does not publish its fees. The Cliffs lists Golf membership at $100,000 to join plus $1,796 a month.
 
 Keowee Key 2026 golf and owner fees (Keowee Key 2026 Property Owners' Fee Schedule, updated Jan 2, 2026): golf $30.00 per round for 18 holes and $20.00 for 9 holes (full member); driving range $260 a year individual, $325 family; annual assessment $5,420 improved ($452 a month), $3,154 unimproved; new-owner capital assessment $7,640 improved, $3,056 unimproved; utility $88 a month improved, $108 a quarter unimproved, $35 one-time admin fee; club dining minimum $780 a year multi-person household, $390 single.
 
@@ -62,7 +62,7 @@ Q: What are the golf communities on Lake Keowee?
 A: Lake Keowee has three golf community groups: The Cliffs at Keowee (Keowee Vineyards, Keowee Falls and Keowee Springs, with one Cliffs membership across seven Cliffs communities), Old Edwards Reserve at Lake Keowee in Sunset, and Keowee Key in Salem.
 
 Q: How much does a Cliffs membership cost?
-A: Cliffs membership figures are available on request through the contact form on this site. Ask before you make an offer, because membership is bought separately after you own a qualifying property and does not transfer with a sale.
+A: Per The Cliffs' Schedule of Dues & Fees (current as of Dec 2026), Golf membership initiation is $100,000, rising to $125,000 on April 1, 2027, plus a $3,000 Home Club Improvement Fee, and Full Golf monthly dues are $1,796. Active membership is $50,000 to join plus a $3,000 Home Club Improvement Fee, with dues of $893 a month. Membership is bought separately after you own a qualifying property and does not transfer with a sale.
 
 Q: Is golf included at Keowee Key?
 A: The Keowee Key Property Owners' Association says owners enjoy the use of all amenities with no additional joining fees. Owners pay the annual assessment ($5,420 for an improved property in 2026), and the 2026 schedule lists golf at $30 per 18 holes or $20 per 9 holes for a full member. The schedule does not say who qualifies as a full member, so confirm with the POA.
@@ -115,7 +115,7 @@ Sources: Oconee County: Zoning Districts (Control Free District) <https://oconee
 
 ## Lake Keowee waterfront home prices
 URL: https://keoweewaterfronthomes.com/lake-keowee-waterfront-home-prices/
-Updated: 2026-11-03
+Updated: 2026-12-11
 
 Lakefront homes on Lake Keowee typically range from about $600,000 to $10 million or more, with a median around $2 million. The median sold price of a single-family lakefront home was $2,062,500 (194 sales, from $357,000 to $9,750,000), and the median time on the market was 61 days. Condos, mostly in Keowee Key, are currently listed from $339,900, and leased-land cottages offer a lower entry point. Based on information from the Western Upstate MLS, sold Nov 2025 to Oct 2026; active as of Nov 3, 2026. Deemed reliable but not guaranteed.
 
@@ -194,7 +194,7 @@ Sources: The Cliffs: Communities <https://cliffsliving.com/communities/>; The Cl
 
 ## The Reserve at Lake Keowee, Sunset, SC
 URL: https://keoweewaterfronthomes.com/the-reserve-at-lake-keowee/
-Updated: 2026-11-03
+Updated: 2026-12-11
 
 The Reserve at Lake Keowee is a private 3,900-acre community in Sunset, South Carolina. It has a Jack Nicklaus Signature golf course, a marina, about 30 miles of lakefront, five restaurants and bars, a wellness center, tennis and pickleball, and custom homes and homesites overlooking the lake, the golf course or the woods.
 
@@ -223,7 +223,7 @@ Sources: The Reserve at Lake Keowee: community website (oldedwardsreserve.com) <
 
 ## The Cliffs at Keowee: Vineyards, Falls and Springs
 URL: https://keoweewaterfronthomes.com/the-cliffs-at-keowee/
-Updated: 2026-11-03
+Updated: 2026-12-11
 
 The Cliffs has three Lake Keowee communities: Keowee Falls, Keowee Springs and Keowee Vineyards. Membership is tied to the property, not the owner, and does not transfer automatically when a home sells. A new owner whose property is eligible can apply for one.
 
@@ -503,7 +503,7 @@ Sources: SC Department of Natural Resources: Lake Keowee (18,372 acres in text, 
 
 ## 12 things to know before buying on Lake Keowee
 URL: https://keoweewaterfronthomes.com/things-to-know-before-buying-on-lake-keowee/
-Updated: 2026-12-01
+Updated: 2026-12-11
 
 Before you buy on Lake Keowee, confirm the dock with Duke Energy (it approves every dock and does not pre-approve them for buyers), measure depth at low water rather than trusting "deep water," know which county the lot is in and apply for the 4% primary-residence rate by mid-January, check Oconee's lake overlay rules, get community fees in writing, read rental covenants, and look up the address on FEMA's flood map.
 
@@ -626,7 +626,7 @@ A: Keowee Shores Grill at Keowee Marina has a courtesy dock, with seasonal hours
 Sources: Keowee Marina: home page (address, phone, 300+ slips and dry storage, 24 rental boats, family-run 40+ years) <https://www.keoweemarina.com/>; Keowee Marina: Amenities (two public ramps $15 per launch or $150 a year, fuel dock, pump-out, storage, Keowee Shores Grill) <https://www.keoweemarina.com/amenities/>; Keowee Marina: Boat rentals (fuel included, no license needed, 48-hour cancellation) <https://www.keoweemarina.com/boat-rentals/>; Sunset Marina on Lake Keowee: home page (address, phone, hours, redevelopment) <https://www.sunsetonkeowee.com/>; Sunset Marina: FAQs (age 25/18, $500 pre-authorization, gas, dogs, grills, cancellations, food) <https://www.sunsetonkeowee.com/faq>; Captain Cam's Watersports: home page and jet ski rentals (fleet, ramp meetups, age, fees, not affiliated with Keowee Marina) <https://captaincamswatersports.com/jetskirentals>; Oconee County Parks: South Cove Park and fee schedule <https://experienceoconee.com/parks/south-cove-park>; Oconee County Parks: High Falls Park and fee schedule <https://experienceoconee.com/parks/high-falls-park>; Pickens County: Mile Creek Park (parking fees; amenities page for ramps, docks, cabins, campsites) <https://www.co.pickens.sc.us/departments/parks,_recreation,___tourism/mile_creek_park/about.php>; South Carolina State Parks: Keowee-Toxaway <https://southcarolinaparks.com/keowee-toxaway>; South Carolina State Parks: Devils Fork <https://southcarolinaparks.com/devils-fork>; Duke Energy: Keowee-Toxaway Project (17,700 acres, 388 miles of shoreline) <https://www.duke-energy.com/community/lakes/hydroelectric-relicensing/keowee-toxaway/keowee-toxaway-project>
 ## The best Lake Keowee communities, ranked by lifestyle
 URL: https://keoweewaterfronthomes.com/best-lake-keowee-communities/
-Updated: 2026-12-01
+Updated: 2026-12-11
 
 For club life and golf choice, The Cliffs at Keowee (Falls, Springs and Vineyards). For resort-style privacy, The Reserve at Lake Keowee in Sunset (median sale $2.525M). For year-round neighbors and value, Keowee Key in Salem (median sale $775K, $5,420 annual assessment). For low dues near Clemson, Waterford Pointe in Seneca ($946 a year). For building near Lake Jocassee, the new Falls Park at Keowee. Or buy outside a community for the most freedom.
 
@@ -853,9 +853,9 @@ Sources: Nicklaus Design: The Reserve at Lake Keowee — designer Jack Nicklaus;
 
 ## The Cliffs at Keowee Falls: Membership, Course Rating and Designer
 URL: https://keoweewaterfronthomes.com/the-cliffs-at-keowee-falls-golf/
-Updated: 2026-12-04
+Updated: 2026-12-11
 
-The Cliffs at Keowee Falls in Salem has a Jack Nicklaus Signature course, par 72, with a published rating of 61.3–75.6 and a slope of 111–144. Falls Creek winds through seven holes. You buy a qualifying home or homesite first, then may apply for Active or Golf membership, which is described as covering all seven Cliffs communities. Fees are not published.
+The Cliffs at Keowee Falls in Salem has a Jack Nicklaus Signature course, par 72, with a published rating of 61.3–75.6 and a slope of 111–144. Falls Creek winds through seven holes. You buy a qualifying home or homesite first, then may apply for Active or Golf membership, which is described as covering all seven Cliffs communities. Golf membership initiation is $100,000 plus a $3,000 Home Club Improvement Fee, and Full Golf dues are $1,796 a month (The Cliffs' Schedule of Dues & Fees (current as of Dec 2026)).
 
 Q: Can I book a public tee time?
 A: No. Official pages describe a private club. Access is through membership after you own a qualifying property.
@@ -864,15 +864,15 @@ Q: Does a Golf Membership include only Falls?
 A: No. The official club pages describe Golf Membership as providing access to all seven Cliffs courses.
 
 Q: What are the dues?
-A: They are not published on the official website.
+A: Per The Cliffs' Schedule of Dues & Fees (current as of Dec 2026), Full Golf monthly dues are $1,796 and Active monthly dues are $893. Golf membership initiation is $100,000, rising to $125,000 on April 1, 2027, and Active initiation is $50,000, each plus a $3,000 Home Club Improvement Fee.
 
 Sources: The Cliffs at Keowee Falls official community page <https://cliffsliving.com/community/the-cliffs-at-keowee-falls/>; The Cliffs official club and membership page <https://cliffsliving.com/the-club/>
 
 ## The Cliffs at Keowee Vineyards: Membership, Course Rating and Designer
 URL: https://keoweewaterfronthomes.com/the-cliffs-at-keowee-vineyards-golf/
-Updated: 2026-12-04
+Updated: 2026-12-11
 
-Keowee Vineyards in Sunset has an 18-hole Tom Fazio course, par 71, rating 61.5–74.2 and slope 105–152, with eight holes on Lake Keowee and five with Blue Ridge views. Cliffs Golf Membership, after you own a qualifying property, is described as covering all seven communities. Fees are not published.
+Keowee Vineyards in Sunset has an 18-hole Tom Fazio course, par 71, rating 61.5–74.2 and slope 105–152, with eight holes on Lake Keowee and five with Blue Ridge views. Cliffs Golf Membership, after you own a qualifying property, is described as covering all seven communities. Golf membership initiation is $100,000 plus a $3,000 Home Club Improvement Fee, and Full Golf dues are $1,796 a month (The Cliffs' Schedule of Dues & Fees (current as of Dec 2026)).
 
 Q: Are the lakefront holes open to the public?
 A: The official pages describe a private club community. Access is through membership.
@@ -884,9 +884,9 @@ Sources: The Cliffs at Keowee Vineyards official community page <https://cliffsl
 
 ## The Cliffs at Keowee Springs: Membership, Course Rating and Designer
 URL: https://keoweewaterfronthomes.com/the-cliffs-at-keowee-springs-golf/
-Updated: 2026-12-04
+Updated: 2026-12-11
 
-Keowee Springs, in the Six Mile area, has a Tom Fazio course laid out as three sixes, with family tees so a group can play 6, 12 or 18. It is par 72, rating 66.2–74.0 and slope 113–139. Club membership is a separate step after you buy a qualifying property, and Golf Membership is described as covering all seven Cliffs courses. Fees are not published.
+Keowee Springs, in the Six Mile area, has a Tom Fazio course laid out as three sixes, with family tees so a group can play 6, 12 or 18. It is par 72, rating 66.2–74.0 and slope 113–139. Club membership is a separate step after you buy a qualifying property, and Golf Membership is described as covering all seven Cliffs courses. Golf membership initiation is $100,000 plus a $3,000 Home Club Improvement Fee, and Full Golf dues are $1,796 a month (The Cliffs' Schedule of Dues & Fees (current as of Dec 2026)).
 
 Q: Can families play fewer than 18 holes?
 A: The official page says the three loops of six and family tees are meant to let a group play 6, 12 or 18.
@@ -915,9 +915,9 @@ Sources: Keowee Key official golf page; Keowee Key Who We Are page; Keowee Key P
 
 ## The Cliffs at Glassy near Lake Keowee: Membership, Course Rating and Designer
 URL: https://keoweewaterfronthomes.com/the-cliffs-at-glassy-golf/
-Updated: 2026-12-04
+Updated: 2026-12-11
 
-The Cliffs at Glassy, in Landrum, is about an hour from Lake Keowee according to the official community page. It is a Tom Jackson mountaintop course, par 72, with a published rating of 57.6–75.4 and slope of 104–154. Access is through a Cliffs Golf Membership after you own a qualifying property. Fees are not published.
+The Cliffs at Glassy, in Landrum, is about an hour from Lake Keowee according to the official community page. It is a Tom Jackson mountaintop course, par 72, with a published rating of 57.6–75.4 and slope of 104–154. Access is through a Cliffs Golf Membership after you own a qualifying property. Golf membership initiation is $100,000 plus a $3,000 Home Club Improvement Fee, and Full Golf dues are $1,796 a month (The Cliffs' Schedule of Dues & Fees (current as of Dec 2026)).
 
 Q: Do I have to live at Glassy to play it?
 A: Official pages describe access through a Cliffs membership after you own a qualifying property in one of the seven communities.
@@ -929,9 +929,9 @@ Sources: The Cliffs at Glassy official community page <https://cliffsliving.com/
 
 ## The Cliffs Valley near Lake Keowee: Membership, Course Rating and Designer
 URL: https://keoweewaterfronthomes.com/the-cliffs-valley-golf/
-Updated: 2026-12-04
+Updated: 2026-12-11
 
-The Cliffs Valley, in Travelers Rest, is about 50 minutes from Lake Keowee according to the official community page. It is a parkland-style Ben Wright course, par 72, with a published rating of 61.6–73.9 and slope of 103–137. Access is through a Cliffs Golf Membership after you own a qualifying property. Fees are not published.
+The Cliffs Valley, in Travelers Rest, is about 50 minutes from Lake Keowee according to the official community page. It is a parkland-style Ben Wright course, par 72, with a published rating of 61.6–73.9 and slope of 103–137. Access is through a Cliffs Golf Membership after you own a qualifying property. Golf membership initiation is $100,000 plus a $3,000 Home Club Improvement Fee, and Full Golf dues are $1,796 a month (The Cliffs' Schedule of Dues & Fees (current as of Dec 2026)).
 
 Q: Is Valley a public course?
 A: No. Official pages describe a private Cliffs community course, accessed through club membership.
@@ -943,9 +943,9 @@ Sources: The Cliffs Valley official community page <https://cliffsliving.com/com
 
 ## The Cliffs at Mountain Park near Lake Keowee: Membership, Course Rating and Designer
 URL: https://keoweewaterfronthomes.com/the-cliffs-at-mountain-park-golf/
-Updated: 2026-12-04
+Updated: 2026-12-11
 
-Mountain Park, in Marietta, is about 45 minutes from Lake Keowee according to the official community page. It is a Gary Player Signature, links-style course along the North Saluda River, par 72, with a published rating of 62.5–74.5 and slope of 109–136. Access is through a Cliffs Golf Membership after you own a qualifying property. Fees are not published.
+Mountain Park, in Marietta, is about 45 minutes from Lake Keowee according to the official community page. It is a Gary Player Signature, links-style course along the North Saluda River, par 72, with a published rating of 62.5–74.5 and slope of 109–136. Access is through a Cliffs Golf Membership after you own a qualifying property. Golf membership initiation is $100,000 plus a $3,000 Home Club Improvement Fee, and Full Golf dues are $1,796 a month (The Cliffs' Schedule of Dues & Fees (current as of Dec 2026)).
 
 Q: Is this a public Player course?
 A: No. Official pages describe a private Cliffs community course.
@@ -1060,7 +1060,7 @@ Sources: Western Upstate MLS data via Laura Millslagle's live search (lauramills
 
 ## Lake Keowee Luxury Homes $3M+ (Dec 2026)
 URL: https://keoweewaterfronthomes.com/lake-keowee-luxury-homes-3-million/
-Updated: 2026-12-09
+Updated: 2026-12-11
 
 23 Lake Keowee waterfront homes at $3M and up on Dec 9, 2026, $3,100,000 to $11,995,000, median $3,950,000. Where they are, sizes, club costs and a live search.
 
@@ -1088,13 +1088,13 @@ Updated: 2026-12-11
 Lake Keowee HOA, POA and club fees by community from official sources: Keowee Key 2026 assessments, Waterford Pointe dues, Falls Park Lake Club, and who to ask at The Cliffs and The Reserve.
 
 Q: How much are HOA fees on Lake Keowee?
-A: It depends on the community, and not every community publishes its fees. Keowee Key's 2026 schedule is $5,420 a year ($452 a month) for an improved property or $3,154 a year for a vacant lot, plus a one-time capital assessment at closing of $7,640 or $3,056. Waterford Pointe owner dues are $946 a year. The Cliffs and The Reserve do not publish dues or membership fees, so ask for them in writing. Figures are from each association's own published schedule or website, checked Dec 9, 2026.
+A: It depends on the community, and not every community publishes its fees. Keowee Key's 2026 schedule is $5,420 a year ($452 a month) for an improved property or $3,154 a year for a vacant lot, plus a one-time capital assessment at closing of $7,640 or $3,056. Waterford Pointe owner dues are $946 a year. The Cliffs lists Golf membership at $100,000 to join plus $1,796 a month, and Active at $50,000 plus $893 a month. The Reserve does not publish dues or membership fees, so ask for them in writing. Figures are from each association's own published schedule or website, checked Dec 9, 2026.
 
 Q: What are the HOA fees at Keowee Key in 2026?
 A: The Keowee Key POA's 2026 schedule lists $5,420 a year for an improved property ($452 a month) and $3,154 for an unimproved lot, plus a one-time new owner capital assessment of $7,640 or $3,056.
 
 Q: How much are Cliffs membership dues?
-A: The Cliffs does not publish initiation fees or dues. It says they vary by membership type, residency status and property and are given by its real estate team. Ask for them in writing.
+A: Per The Cliffs' Schedule of Dues & Fees (current as of Dec 2026), Full Golf monthly dues are $1,796 and Active monthly dues are $893. Golf membership initiation is $100,000, rising to $125,000 on April 1, 2027, and Active initiation is $50,000; both add a $3,000 Home Club Improvement Fee. Community POA fees are separate.
 
 Q: What are the HOA dues at The Reserve at Lake Keowee?
 A: The community does not publish its dues or membership fees. MLS listings describe them, see our Reserve guide, but ask the club for the current schedule.
