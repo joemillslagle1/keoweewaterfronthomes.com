@@ -337,3 +337,17 @@ footer .ig-foot svg{width:20px;height:20px}
 .whatsnew ul{margin:10px 0 6px;padding-left:20px}
 .whatsnew li{margin-bottom:12px;font-size:15.5px;line-height:1.55}
 .nums.wide td:first-child,.nums.wide th:first-child{white-space:nowrap;width:auto}
+
+/* Dec 12, 2026: golf course rating and slope boxes */
+.ratebox{background:#fff;border:1px solid rgba(19,33,43,.12);border-left:3px solid var(--brass);padding:18px 20px 6px;margin:0 0 30px}
+.ratebox h2{margin-top:0;font-size:26px}
+.ratebox .tablewrap{margin:0 0 16px}
+table.grate{width:100%}
+table.grate caption{text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-dk);font-weight:600;padding:0 0 6px}
+table.grate td,table.grate th{padding:8px 10px;overflow-wrap:normal}
+table.grate td:first-child,table.grate th:first-child{width:auto;overflow-wrap:normal}
+table.grate td:not(:first-child),table.grate th:not(:first-child){white-space:nowrap}
+.teetag{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-dk);border:1px solid rgba(19,33,43,.2);padding:0 5px;margin-left:4px;vertical-align:1px}
+.ratebox .ratefoot{margin-bottom:12px}
+@media (max-width:480px){.ratebox{padding:16px 12px 4px}table.grate{font-size:13px}table.grate td,table.grate th{padding:7px 5px}table.grate th{letter-spacing:.03em}.teetag{display:block;width:max-content;margin:3px 0 0}}
+table.grate.rank td:nth-child(2),table.grate.rank th:nth-child(2){white-space:normal}
