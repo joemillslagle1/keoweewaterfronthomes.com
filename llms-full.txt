@@ -228,7 +228,7 @@ Sources: Western Upstate MLS data for Lake Keowee lakefront homes, pulled by Lau
 
 ## Lake Keowee gated communities
 URL: https://keoweewaterfronthomes.com/lake-keowee-gated-communities/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Lake Keowee’s gated communities split into three types. Club communities (The Cliffs at Keowee Falls, Springs and Vineyards, and The Reserve at Lake Keowee) sell a resort life with golf, marinas and dining, and membership comes with the property. Keowee Key is a 1,600-acre owner-run community where residents collectively own the amenities. Smaller gated neighborhoods such as Keowee Harbours and the new Falls Park at Keowee trade the big club for a gate, a dock and lower carrying costs.
 
@@ -256,7 +256,7 @@ A: Falls Park at Keowee projects Legacy homesites from $150K and Heritage homesi
 Q: Who owns the amenities in Keowee Key?
 A: Keowee Key says its residents collectively own all common property through the property owners association, which runs its own water and sewer, 24/7 security and about 100 full-time staff. That is different from a developer-owned club, where membership is bought separately.
 
-Sources (checked Dec 16, 2026): The Cliffs: The Cliffs at Keowee Falls; The Cliffs: The Cliffs at Keowee Springs; The Cliffs: The Cliffs at Keowee Vineyards; The Cliffs: Working With Us (gate access, memberships, amenity tours); The Cliffs: Getting Here; Old Edwards Reserve (The Reserve at Lake Keowee): community website; Keowee Key Fact Sheet and Who We Are (Keowee Key POA); Keowee Key: Boating; Keowee Key: Buyer Information; Keowee Harbours: community website; Falls Park at Keowee: community website; Waterford Pointe: community website
+Sources (checked Dec 17, 2026): MLS listing data for Highland Shores (Salem), Keowee Bay (Salem) and Harbour Pointe (Six Mile): security and community-feature fields and listing directions, checked Dec 17, 2026; The Cliffs: The Cliffs at Keowee Falls; The Cliffs: The Cliffs at Keowee Springs; The Cliffs: The Cliffs at Keowee Vineyards; The Cliffs: Working With Us (gate access, memberships, amenity tours); The Cliffs: Getting Here; Old Edwards Reserve (The Reserve at Lake Keowee): community website; Keowee Key Fact Sheet and Who We Are (Keowee Key POA); Keowee Key: Boating; Keowee Key: Buyer Information; Keowee Harbours: community website; Falls Park at Keowee: community website; Waterford Pointe: community website
 
 ## The Reserve at Lake Keowee real estate for sale, Sunset, SC
 URL: https://keoweewaterfronthomes.com/the-reserve-at-lake-keowee/
@@ -1635,7 +1635,7 @@ A: At 65 (or if disabled or legally blind), the exemption removes the first $50,
 
 ## Oconee Nuclear Station and Lake Keowee: what a buyer should actually know
 URL: https://keoweewaterfronthomes.com/oconee-nuclear-station-lake-keowee/
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 Lake Keowee exists partly to cool Duke Energy’s Oconee Nuclear Station, a three-reactor plant on the lake near Seneca, just north of SC Highway 183. Its licenses now run to 2053 and 2054. About 97,680 people live inside its 10-mile emergency planning zone, which takes in Clemson, the Seneca side of the lake and Keowee Key. If you buy inside that zone, learn your zone letter, turn on emergency alerts on your phone, and pick up free potassium iodide from the county health department. Standard homeowners policies exclude nuclear accidents; federal Price-Anderson coverage handles that instead.
 
@@ -1664,9 +1664,9 @@ Q: Can I boat near Oconee Nuclear Station?
 A: Duke’s Shoreline Management Plan map marks a one-mile exclusion-area radius around the station, so keep your distance. You can visit by boat at Duke’s World of Energy, which has a guest dock with several slips.
 
 Q: Does the nuclear plant lower Lake Keowee home prices?
-A: We have not found a credible, current study that measures it, so we make no claim either way. Compare sold prices for the specific homes you are considering.
+A: One peer-reviewed study, by Dickes, Wyman and Springs in the Appraisal Journal (2013), examined 826 vacant Lake Keowee lots sold from 2000 to 2009 and found a statistically significant relationship between distance from the station and lot prices; it found no significant effect from views of the towers. The paper describes the direction inconsistently and covers lots, not homes, so we make no claim either way about today’s prices. Compare sold prices for the specific homes you are considering.
 
-Sources (checked Dec 16, 2026): U.S. Nuclear Regulatory Commission: Status of Subsequent License Renewal Applications (updated Dec 14, 2026); NRC: Oconee Nuclear Station, Unit 1 reactor page (updated Oct 29, 2026); NRC News Release 25-014: NRC Renews Oconee Station Operating Licenses for a Second Time (March 31, 2025); NRC: Emergency Planning Zones (updated Aug 25, 2026); NRC: Backgrounder on Nuclear Insurance and Disaster Relief (updated Sept 8, 2026); NRC: Reactive inspection decision, Oconee Units 2 and 3 loss of offsite power, May 15, 2025 (ADAMS ML25147A096); SC Emergency Management Division: Oconee Nuclear Station Base Plan, SCORERP Part 1 (September 2026); SCEMD: Oconee Nuclear Station Annex 1, Alert and Notification (September 2026); Duke Energy: Oconee Nuclear Station 2027 Emergency Preparedness Information (guide); NRC: Oconee Nuclear Station Unit 2 and Unit 3 reactor pages (updated Oct 29, 2026); SC Department of Public Health: Potassium Iodide (KI); Duke Energy: World of Energy at Oconee Nuclear Station, and Visit Us page; Duke Energy: Lake Keowee Shoreline Management Plan, map sheet 3 of 7; SC Department of Natural Resources: Lake Keowee description
+Sources (checked Dec 17, 2026): Dickes, L., Wyman, D. and Springs, S., “The power of energy: effects of a nuclear power station on land sale prices,” The Appraisal Journal, Jan 1, 2013 (checked Dec 17, 2026); U.S. Nuclear Regulatory Commission: Status of Subsequent License Renewal Applications (updated Dec 14, 2026); NRC: Oconee Nuclear Station, Unit 1 reactor page (updated Oct 29, 2026); NRC News Release 25-014: NRC Renews Oconee Station Operating Licenses for a Second Time (March 31, 2025); NRC: Emergency Planning Zones (updated Aug 25, 2026); NRC: Backgrounder on Nuclear Insurance and Disaster Relief (updated Sept 8, 2026); NRC: Reactive inspection decision, Oconee Units 2 and 3 loss of offsite power, May 15, 2025 (ADAMS ML25147A096); SC Emergency Management Division: Oconee Nuclear Station Base Plan, SCORERP Part 1 (September 2026); SCEMD: Oconee Nuclear Station Annex 1, Alert and Notification (September 2026); Duke Energy: Oconee Nuclear Station 2027 Emergency Preparedness Information (guide); NRC: Oconee Nuclear Station Unit 2 and Unit 3 reactor pages (updated Oct 29, 2026); SC Department of Public Health: Potassium Iodide (KI); Duke Energy: World of Energy at Oconee Nuclear Station, and Visit Us page; Duke Energy: Lake Keowee Shoreline Management Plan, map sheet 3 of 7; SC Department of Natural Resources: Lake Keowee description
 
 ## Lake Keowee boating rules: the law, the wake and the dock next door
 URL: https://keoweewaterfronthomes.com/lake-keowee-boating-rules/
@@ -1702,3 +1702,96 @@ Q: How many public boat ramps are on Lake Keowee?
 A: SCDNR lists 9 boat ramps and 3 marinas with pump-outs on Lake Keowee. Swimming is banned within 50 feet of a public ramp, and boats must slow to no wake within 200 feet of it.
 
 Sources (checked Dec 16, 2026): South Carolina Code of Laws, Title 50, Chapter 21 (Watercraft), SC Legislature: Sections 50-21-10, 50-21-85, 50-21-87, 50-21-90, 50-21-95, 50-21-110, 50-21-111, 50-21-112, 50-21-113, 50-21-114, 50-21-125, 50-21-810, 50-21-820 and 50-21-870; SC Department of Natural Resources: Boater Education (course list and prices); SCDNR: Title and Register a Watercraft, Fees; SCDNR: Title and Register a Watercraft, Frequently Asked Questions; SCDNR: Title and Register a Watercraft or Outboard Motor in SC (Act 109 changes from Jan 1, 2027); SCDNR: Lake Keowee description and general information; U.S. Coast Guard: New law requiring use of engine cut-off switches (March 2021 bulletin); Duke Energy: Lake Keowee Shoreline Management Plan, map sheet 3 of 7; SC Emergency Management Division: Oconee Nuclear Station Base Plan (September 2026); Duke Energy: World of Energy at Oconee Nuclear Station
+
+## Falls Park at Keowee: new homesites between two lakes
+URL: https://keoweewaterfronthomes.com/falls-park-at-keowee/
+Updated: 2026-12-17
+
+Falls Park at Keowee is a new gated community of 71 homesites, averaging about 2 acres, on 233 acres in Salem, SC between Lake Keowee and Lake Jocassee, about 1.25 miles from Devils Fork State Park. It has a private Lake Keowee landing with 42 slips. The developer projects Legacy lots from $150K and Heritage lots from $250K, a one-time $50,000 Lake Club initiation and POA dues of about $2,500 a year, and anticipates reservations opening in Spring 2027 with a $10,000 refundable deposit. All pricing is projected and subject to change.
+
+Q: Where is Falls Park at Keowee?
+A: At 159 Jocassee Point Road in Salem, SC, between Lake Keowee and Lake Jocassee, about 1.25 miles from Devils Fork State Park, according to the developer.
+
+Q: How much are Falls Park at Keowee lots?
+A: The developer projects Legacy lots from $150K and Heritage lots from $250K, subject to change before release. Add a projected $50,000 one-time Lake Club initiation.
+
+Q: When can I reserve a homesite?
+A: The developer anticipates reservations opening in Spring 2027, with a $10,000 refundable deposit plus $5,000 to lock a specific lot, held in escrow. Buyers get 24 hours to sign and close within 45 days.
+
+Q: Does Falls Park have lake access?
+A: Yes. It describes a private Lake Keowee landing with 42 slips across two dock trees (28 community and 14 Heritage) and boat storage a quarter mile from the lake.
+
+Q: What are the HOA fees at Falls Park at Keowee?
+A: The developer anticipates POA dues of about $2,500 a year. Annual Lake Club dues have not been finalized.
+
+Q: Can I use my own builder at Falls Park?
+A: Yes, any South Carolina licensed builder approved by the architectural review board. Homes must be at least 1,600 square feet, use earth-tone exteriors and be completed within 18 months of starting.
+
+Q: Does Falls Park have natural gas and sewer?
+A: No. The developer lists Duke Energy power and Spectrum internet, no natural gas, and septic systems.
+
+Q: Are short-term rentals allowed at Falls Park at Keowee?
+A: The developer says short-term rentals are allowed per the covenants. Read the recorded covenants for the specific restrictions.
+
+Sources (checked Dec 17, 2026): Falls Park at Keowee developer site (fallsparkatkeowee.com): home, homesites, Lake Club, FAQ and reservation pages, checked Dec 17, 2026; Photo: Andy Montgomery, “Lake Keowee (reservoir) in South Carolina,” Wikimedia Commons, CC BY-SA 2.0
+
+## Is Lake Keowee man-made? Yes, and younger than most of the people who live on it
+URL: https://keoweewaterfronthomes.com/is-lake-keowee-man-made-history/
+Updated: 2026-12-17
+
+Yes. Lake Keowee is a man-made reservoir that Duke Energy created by damming the Keowee and Little rivers. Construction started in 1967, Keowee Hydro Station went into commercial operation on April 17, 1971, and the lake now covers roughly 17,700 to 18,400 acres depending on whose measure you use, with a mean depth of about 50 feet and a maximum of about 155 feet. It was built to generate hydropower and to cool Oconee Nuclear Station, and it sits on top of river valleys that once held farms, cemeteries, an 18th-century fort and the Cherokee town of Keowee.
+
+Q: Is Lake Keowee a natural lake?
+A: No. Duke Energy created it by damming the Keowee and Little rivers as part of the Keowee-Toxaway Project. Construction began in 1967 and Keowee Hydro Station entered commercial operation on April 17, 1971.
+
+Q: When was Lake Keowee built?
+A: Duke Energy’s license exhibit says Keowee construction began in 1967 and was completed in 1971, with commercial operation on April 17, 1971. The Oconee History Museum dates the groundbreaking to April 1967 and the dedication to October 1973.
+
+Q: How deep is Lake Keowee?
+A: SCDNR gives a mean depth of about 50 feet and a maximum of about 155 feet. Its fact table lists an average depth of 53 feet.
+
+Q: How big is Lake Keowee?
+A: SCDNR describes it as an 18,372-acre reservoir with about 387 miles of shoreline. Duke Energy lists about 17,700 acres and about 388 miles of shoreline at full pond, which is 800 feet above mean sea level.
+
+Q: Why was Lake Keowee built?
+A: To generate hydroelectric power at Keowee Hydro Station and to provide cooling water for Oconee Nuclear Station. SCDNR describes it as a cooling reservoir for the plant.
+
+Q: What is under Lake Keowee?
+A: River valleys that were cleared before flooding, with cemeteries relocated, per the Oconee History Museum. The site of the Cherokee town of Keowee and Fort Prince George, built in 1753, were excavated in 1970 before they were submerged.
+
+Q: Who owns Lake Keowee?
+A: It is part of Duke Energy’s federally licensed Keowee-Toxaway Project. Duke’s current 30-year license took effect Sept 1, 2016, and Duke manages docks and the shoreline under it.
+
+Q: Is Lake Keowee connected to Lake Jocassee?
+A: Yes, as one project. Jocassee sits upstream, and water released through Jocassee Dam flows into Lake Keowee. Jocassee Dam is 385 feet high, per Duke.
+
+Sources (checked Dec 17, 2026): SC Department of Natural Resources: Lake Keowee description and fact table (acreage, rivers, depth, shoreline, ramps); Duke Energy: Keowee-Toxaway Hydroelectric Project page (station capacity and output, dams, dikes, full pond, acreage, shoreline, Jocassee); Duke Energy: Keowee-Toxaway license application Exhibit C, construction history (1967 to 1975 dates); Duke Energy: Keowee-Toxaway relicensing page (1966 license, 2014 application, 2016 license, conserved acreage); Oconee History Museum: Lake Keowee and Duke Energy history (groundbreaking, dedication, basin clearing, cemetery relocation, connecting canal); Wikipedia: Fort Prince George and Lake Keowee articles (secondary source, used only for the 1753 fort date and 1970 excavations); Photo: Matthew T. Bradley, “Inundated 38Oc1,” Wikimedia Commons, CC BY 2.0
+
+## Bad Creek relicensing and Bad Creek II: what Duke’s plans mean for Lake Jocassee and Lake Keowee
+URL: https://keoweewaterfronthomes.com/bad-creek-relicensing-lake-jocassee-keowee/
+Updated: 2026-12-17
+
+Bad Creek is Duke Energy’s pumped storage station above Lake Jocassee. Its federal license (FERC Project No. 2740) expires July 31, 2027, and Duke applied for a new one on July 14, 2025. The application includes Bad Creek II, a proposed second underground powerhouse that Duke calls “a new 1,400-megawatt” complex, taking about seven years to build. Duke says it proposes no changes to the normal operating ranges of Jocassee or Keowee, and its modeling shows little to no difference in Keowee’s daily level swings.
+
+Q: What is Bad Creek?
+A: Duke Energy’s Bad Creek Pumped Storage Station in Oconee County, SC. It pumps water from Lake Jocassee to a 363-acre upper reservoir and releases it through turbines when power is needed.
+
+Q: When does the Bad Creek license expire?
+A: July 31, 2027. The FERC license for Project No. 2740 was issued Aug 1, 1977, and Duke filed its relicensing application on July 14, 2025.
+
+Q: What is Bad Creek II?
+A: A proposed second underground powerhouse with four reversible units, part of Duke’s relicensing application. Duke describes it as a new 1,400-megawatt complex and estimates about seven years of construction.
+
+Q: Will Bad Creek II change Lake Keowee water levels?
+A: Duke says it proposes no changes to the normal operating ranges of Jocassee or Keowee, and its modeling shows little to no difference in Keowee’s 24-hour level fluctuations.
+
+Q: Will Lake Jocassee levels change?
+A: Duke’s model shows Jocassee’s 24-hour fluctuations decreasing by about 0.2 to 0.4 feet about 97% of the time with Bad Creek II, with no change to its normal operating range of 1,080 to 1,110 feet.
+
+Q: Can residents still comment on Bad Creek relicensing?
+A: The formal comment deadline on the application was April 28, 2026. You can follow the docket, P-2740, in FERC’s eLibrary; FERC targets its environmental assessment for May 7, 2027.
+
+Q: Will Bad Creek affect Oconee Nuclear Station or Keowee drinking water?
+A: Duke’s application says its modeling shows no effect on Keowee municipal water intakes or Oconee Nuclear Station.
+
+Sources (checked Dec 17, 2026): Duke Energy: Bad Creek Pumped Storage Project, FERC No. 2740, Section 401 Water Quality Certification application to SC, April 16, 2026 (license dates, Bad Creek II, construction time, lake-level modeling, commitments); Federal Register, Mar 4, 2026: FERC notice of application accepted for filing, Bad Creek Project No. 2740 (station and reservoir data, Jocassee range, comment deadline); Federal Register document 2026-10228: FERC notice of intent to prepare an environmental assessment for Bad Creek (May 7, 2027 target); Photo: P. Hughes, “South Carolina - Lake Jocassee 03,” Wikimedia Commons, CC BY 4.0
