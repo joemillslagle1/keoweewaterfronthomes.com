@@ -340,7 +340,7 @@ Sources: The Reserve at Lake Keowee: community website (oldedwardsreserve.com) <
 
 ## The Cliffs at Keowee homes for sale: Vineyards, Falls and Springs
 URL: https://keoweewaterfronthomes.com/the-cliffs-at-keowee/
-Updated: 2026-12-12
+Updated: 2026-12-18
 
 The Cliffs at Keowee homes for sale are spread across three Lake Keowee communities: Keowee Falls, Keowee Springs and Keowee Vineyards. Membership is tied to the property, not the owner, and does not transfer automatically when a home sells. A new owner whose property is eligible can apply for one.
 
@@ -365,7 +365,22 @@ A: Yes. The original Cliffs at Keowee neighborhood, developed in 1995 on the nor
 Q: What is the difference between the Cliffs Club and the property owners' association?
 A: The Cliffs Club owns and runs the golf, wellness and club amenities and requires a membership. The owners' association handles covenants, building guidelines, roads, common grounds and gates. They are separate organizations.
 
-Sources: The Cliffs: Communities <https://cliffsliving.com/communities/>; The Cliffs at Keowee Falls <https://cliffsliving.com/community/the-cliffs-at-keowee-falls/>; The Cliffs at Keowee Springs <https://cliffsliving.com/community/the-cliffs-at-keowee-springs/>; The Cliffs at Keowee Vineyards <https://cliffsliving.com/community/the-cliffs-at-keowee-vineyards/>; The Cliffs: Working With Us (gate access, memberships, tours) <https://cliffsliving.com/working-with-us/>; The Cliffs: Membership information <https://cliffsliving.com/blog/club-life/the-cliffs-membership-access-to-seven-communities/>; Mountain Lake Paradise Realty: The Cliffs at Keowee (original community, checked Dec 8, 2026); Lake Keowee Real Estate: communities (checked Dec 8, 2026); Vineyards Connections: community association vs. Cliffs Club (checked Dec 8, 2026)
+Q: How much does a Cliffs membership cost?
+A: Per The Cliffs’ Schedule of Dues & Fees (current as of Dec 2026), Golf membership initiation is $100,000, rising to $125,000 on April 1, 2027, plus a $3,000 Home Club Improvement Fee, with Full Golf dues of $1,796 a month. Active membership is $50,000 plus $3,000, with dues of $893 a month. POA fees are separate.
+
+Q: What are the published home prices in the Cliffs lake communities?
+A: The Cliffs publishes homes from $1,000,000 to $5M+ at Keowee Falls, $1,300,000 to $5.9M+ at Keowee Springs and $800,000 to $5.9M+ at Keowee Vineyards, and homesites from $100,000 to $1M+ in all three. These are The Cliffs’ published ranges, not MLS statistics.
+
+Q: Which Cliffs lake community has a marina or equestrian center?
+A: The Cliffs describes Keowee Vineyards as home to an equestrian center and a full-service marina. Keowee Springs has a Beach Club and the Lake Club at The Landing.
+
+Q: Can I build my own home in The Cliffs at Keowee?
+A: New homes in The Cliffs go through its Preferred Builder Program and Architectural Review Board. See our guide to building in The Cliffs for builders who list these communities.
+
+Q: How many listings are for sale in the Cliffs at Keowee communities?
+A: On Dec 9, 2026, Laura’s MLS search showed 48 active listings in Cliffs at Keowee Falls (South and North), 23 in Keowee Springs, 22 in Keowee Vineyards and 5 in the original Cliffs at Keowee neighborhood, counting homes and lots. Use the live search buttons for current counts.
+
+Sources (checked Dec 18, 2026): The Cliffs: Communities; The Cliffs at Keowee Falls; The Cliffs at Keowee Springs; The Cliffs at Keowee Vineyards; The Cliffs: Working With Us (gate access, memberships, tours); The Cliffs: Membership information; Mountain Lake Paradise Realty: The Cliffs at Keowee (original community, checked Dec 8, 2026); Lake Keowee Real Estate: communities (checked Dec 8, 2026); Vineyards Connections: community association vs. Cliffs Club (checked Dec 8, 2026); The Cliffs community pages for Keowee Falls, Keowee Springs and Keowee Vineyards, rechecked Dec 18, 2026 (amenities, releases, drive times, published prices); The Cliffs: The Club and Working Within The Cliffs’ Communities pages, checked Dec 18, 2026 (membership types, transfers, gate registration, tours); The Cliffs’ Schedule of Dues & Fees (current as of Dec 2026), as published on this site’s Cliffs membership page; USGA National Course Rating Database, as listed on our Cliffs golf guides (checked Dec 12, 2026); Western Upstate MLS, as shown in Laura Millslagle’s live search on Dec 9, 2026 (market report community counts); Photo: glassblower, “Lake Keowee,” Wikimedia Commons, CC BY 2.0
 
 ## Keowee Key homes for sale and real estate, Salem, SC
 URL: https://keoweewaterfronthomes.com/keowee-key/
@@ -1819,3 +1834,67 @@ A: For 2026–27, 206.8 mills in unincorporated Oconee County, or 98.7 mills on 
 
 Q: Is homeowners insurance expensive on Lake Keowee?
 A: It depends on the house, roof age, fire protection and deductible, so we don't quote an average. Get quotes on the specific home during your inspection period.
+
+## Lake Keowee water levels and the 2026 drought: what the numbers show
+URL: https://keoweewaterfronthomes.com/lake-keowee-water-levels-and-drought/
+Updated: 2026-12-18
+
+On Dec 18, 2026, Duke Energy listed Lake Keowee at 97.7 on its scale where 100 is full pond, 2.3 feet down, and Lake Jocassee at 85.3, 14.7 feet down. Both were at Low Inflow Protocol Stage 2, a drought stage in place since February 2026. In five years of Duke daily data, Keowee’s lowest daily average was 95.3 (Nov 2, 2026), while Jocassee fell to 82.5 (Nov 21, 2026). Through the drought, Keowee stayed in a narrow band while Jocassee, the upstream reservoir, dropped much further.
+
+Q: What is the Lake Keowee water level today?
+A: Duke Energy’s lake level site showed Lake Keowee at 97.7 at 7:12 AM ET on Dec 18, 2026, on a scale where 100 is full pond (800 feet above mean sea level). That is 2.3 feet below full pond, or about 797.7 feet. Levels change daily, so check Duke’s site for the current reading.
+
+Q: Does Lake Keowee go down in a drought?
+A: Less than Lake Jocassee. In Duke’s daily history, Keowee’s lowest daily average in 2026 was 95.3 on Nov 2, 2026, 4.7 feet below full pond, while Jocassee’s lowest was 82.5 on Nov 21, 2026, 17.5 feet below full pond.
+
+Q: What is full pond on Lake Keowee?
+A: Full pond is 800 feet above mean sea level, which Duke shows as 100 on its lake level scale. The 2016 FERC license sets Keowee’s normal minimum at 796 feet and its minimum elevation at 790 feet.
+
+Q: What does Low Inflow Protocol Stage 2 mean?
+A: It is a drought stage in the Keowee-Toxaway Low Inflow Protocol. Duke says Stage 2 was implemented in the basin on Feb 2, 2026. Under Stage 2, Duke asks lakeside residents who withdraw water for irrigation to limit it to two days a week, and dock owners may follow the water with their boats or docks.
+
+Q: Can I move my dock out when the lake is low?
+A: Duke’s shoreline guidelines allow dock owners to follow the water during LIP Stages 2, 3 or 4 without written authorization. Boats and docks must go back to their approved locations within 14 calendar days after Duke publicly declares a return to Stage 1, Stage 0 or Normal.
+
+Q: Why is Lake Jocassee lower than Lake Keowee?
+A: Duke operates the two lakes differently. Jocassee’s license normal minimum is 86 (1,096 feet), while Keowee’s is 96 (796 feet). In 2026 Jocassee dropped well below its normal minimum while Keowee stayed close to full pond.
+
+Q: Are boat ramps closed on Lake Keowee?
+A: Duke’s Oct 11, 2026 notice says some boat ramps may close temporarily due to declining lake levels, and that closures will be listed on the Duke Energy Lake View app and Duke’s lakes site. Check there before launching.
+
+Q: Is the drought ending?
+A: Conditions were improving in mid-December. The U.S. Drought Monitor map dated Dec 15, 2026 showed 27.65% of Oconee County abnormally dry or worse, down from 37.68% a week earlier. Both lakes had risen from their November lows by Dec 18. The basin was still listed at Stage 2.
+
+Sources (checked Dec 18, 2026): Duke Energy Lake Levels site and lake level data (current readings at 7:12 AM ET Dec 18, 2026; daily average history Dec 18, 2021 to Dec 18, 2026; annual normal operating range; Stage 2 notice dated Oct 11, 2026); FERC Order Issuing New License, Keowee-Toxaway Project No. 2503-154 (Aug 16, 2016): Article 402 reservoir elevations, Low Inflow Protocol; Duke Energy: Keowee-Toxaway Drought Management Advisory Group page and updates of Aug 19 and Sept 17, 2026 (stage indicators, storage, streamflow); U.S. Drought Monitor county statistics for Oconee County and Pickens County, SC, maps of Oct 27 to Dec 15, 2026; Duke Energy: Keowee-Toxaway Shoreline Management Guidelines (Sept 1, 2014), following the water during LIP Stages 2, 3 and 4; Photo: P. Hughes, “South Carolina - Lake Jocassee 01,” Wikimedia Commons, CC BY 4.0
+
+## Golf carts at Lake Keowee: South Carolina’s permit, road and 4-mile rules
+URL: https://keoweewaterfronthomes.com/golf-carts-lake-keowee-south-carolina-rules/
+Updated: 2026-12-18
+
+To drive a golf cart on public roads in South Carolina, the owner needs a SCDMV permit decal and registration, which costs $5 and requires proof of ownership and liability insurance. The driver must be at least 16 with a valid license. Unless a local ordinance applies, carts may run only in daylight, only on secondary roads posted 35 mph or less, and only within 4 miles of the registered address, or within 4 miles of a gated community entrance if that address is inside the gated community. Passengers under 12 need a fastened seat belt.
+
+Q: Do I need to register a golf cart in South Carolina?
+A: Yes, to drive it on a public highway. S.C. Code 56-2-90 says the owner must obtain a permit decal and registration certificate from SCDMV, with proof of ownership, proof of liability insurance and a $5 fee.
+
+Q: How much does a South Carolina golf cart permit cost?
+A: SCDMV lists a $5 fee. The permit decal must be replaced every five years or when the owner changes address, whichever is sooner.
+
+Q: How far can I drive a golf cart from my Lake Keowee home?
+A: Unless a local ordinance applies, within 4 miles of the address on the registration certificate, or within 4 miles of an entrance to a gated community if that address is inside the gated community.
+
+Q: Can I drive a golf cart at night in South Carolina?
+A: Under the default state rule, only during daylight hours. A city or county ordinance may allow night driving if the cart has working headlights and taillights, on roads posted 35 mph or less.
+
+Q: How old do you have to be to drive a golf cart on a public road?
+A: At least 16, with a valid driver’s license. Each passenger under 12 must wear a fastened safety belt on public streets and highways.
+
+Q: What roads can a golf cart use?
+A: Under the default rule, only a secondary highway or street with a posted speed limit of 35 mph or less. A cart may cross a faster highway at an intersection.
+
+Q: Can local governments make their own golf cart rules?
+A: Yes. Since May 22, 2025, S.C. Code 56-2-90 lets municipalities and counties in their unincorporated areas set the hours, methods and locations of golf cart operations by ordinance, as long as carts operate only on highways posted 35 mph or less.
+
+Q: Are golf carts allowed in Lake Keowee communities?
+A: State law covers public roads. Community associations can set their own rules for carts on community roads and around amenities, so ask the association for its rules. The Cliffs describes members arriving at the Keowee Springs Beach Club by boat or golf cart.
+
+Sources (checked Dec 18, 2026): S.C. Code of Laws Section 56-2-90, Operating a golf cart on a public highway (2025 Act No. 64, eff. May 22, 2025; amended by 2026 Act No. 164, eff. May 18, 2026), SC Legislature; SCDMV: Golf Carts page (Form GC-2, proof of insurance, driver’s license number, $5 fee, decal and registration, five-year replacement); SC Department of Public Safety: golf cart law checklist (insurance, driver age, seat belts, 4-mile rule, 35 mph, daylight, local ordinances); The Cliffs: Keowee Springs community page (Beach Club reached by boat or golf cart), checked Dec 18, 2026; The Cliffs’ Schedule of Dues & Fees (current as of Dec 2026), as summarized on this site’s Cliffs membership page (cart fees); Photo: DXR, “View of Lake Keowee, Pickens County, SC,” Wikimedia Commons, CC BY-SA 4.0
