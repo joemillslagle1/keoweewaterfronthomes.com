@@ -527,32 +527,30 @@ Sources: We Sell Keowee: Relocating to Lake Keowee (local broker guide: drive ti
 
 ## Lake Keowee schools and Clemson
 URL: https://keoweewaterfronthomes.com/lake-keowee-schools-and-clemson/
-Updated: 2026-11-03
+Updated: 2026-12-21
 
-Lake Keowee is split between two school districts. The Oconee County side is served by the School District of Oconee County, which has three attendance zones: Seneca, Walhalla and West-Oak. The Pickens County side is served by the School District of Pickens County. Which school serves a home depends on its address, and each district has an address lookup. Clemson is about 20 minutes from Keowee Springs and about 40 minutes from Keowee Falls and Vineyards.
+Lake Keowee is split between two school districts: the School District of Oconee County (approximately 10,100 students, three attendance zones) and the School District of Pickens County (approximately 16,500 students). Assignment depends on the address; each district has an address lookup. Drive-time estimates to Clemson from town centers.
 
 Q: What school district serves Lake Keowee in Oconee County?
-A: The School District of Oconee County. It has three attendance zones: Seneca, Walhalla and West-Oak, and serves about 9,500 students. Its offices are at 414 S Pine St, Walhalla, SC 29691, (864) 886-4400.
-
+A: The School District of Oconee County. The district says it serves approximately 10,100 students in three attendance zones and includes 10 elementary schools, 3 middle schools and 3 high schools. Its offices are at 414 S Pine St, Walhalla, SC 29691, (864) 886-4400.
 Q: What school district serves Lake Keowee in Pickens County?
-A: The School District of Pickens County, 1348 Griffin Mill Road, Easley, SC 29640, (864) 397-1000. Use the district's School Locator page to find the school assigned to a specific address.
-
+A: The School District of Pickens County, a county-wide system with 14 elementary schools, five middle schools, four high schools and a Career and Technology Center, and annual enrollment of approximately 16,500 students. Its offices are at 1348 Griffin Mill Road, Easley, SC 29640, (864) 397-1000.
 Q: How do I find the school for a specific Lake Keowee address?
-A: Use the district's own lookup. For Oconee County, enter the address in the School District of Oconee County's school zone locator. For Pickens County, use the School Locator page of the School District of Pickens County. A home near the lake does not automatically map to a particular school.
-
+A: Use the district's own lookup. The School District of Oconee County says it provides a tool that identifies what schools a particular address is zoned to attend, for any property address in Oconee County. Pickens County has a School Locator page with attendance zone maps for elementary, middle and high schools, and says to call Transportation Services at (864) 397-1164 if the locator does not recognize an address.
 Q: Is Keowee Elementary the school for all Lake Keowee homes?
-A: No. Keowee Elementary is in the Walhalla zone, but assignment depends on the home's address. Confirm the school with the district.
-
-Q: How far is Lake Keowee from Clemson University?
-A: The Cliffs lists about 20 minutes from Keowee Springs and about 40 minutes from Keowee Falls and Keowee Vineyards.
-
+A: No. Keowee Elementary is one of the 10 elementary schools listed by the School District of Oconee County, but assignment depends on the home's address, and homes on the Pickens County side are in a different district. Confirm the school for the specific address with the district.
 Q: Which high school serves a Lake Keowee home?
-A: It depends on the address. The district's Walhalla zone includes Walhalla High. Confirm the assignment for the specific address with the district.
-
+A: It depends on the address. The School District of Oconee County lists three high schools: Seneca High, Walhalla High and West-Oak High. The School District of Pickens County lists four high schools. Use the district's address lookup to find the assigned school.
+Q: Why can two homes on the same road be zoned to different schools?
+A: Attendance zone lines can run through neighborhoods, and the county line decides which district a home is in. The Pickens County School Locator page says extra care is needed for a residence on the boundary of two attendance zones, and that if the only way in and out of a street is in another zone, that is the area the home is zoned for.
+Q: How far is Clemson from towns around Lake Keowee?
+A: Routing estimates run on December 21, 2026, without traffic, to downtown Clemson: Seneca about 14 minutes, Six Mile about 16 minutes, the Keowee Key administration office about 26 minutes, Salem about 39 minutes and Sunset about 43 minutes. A specific lake home can differ.
+Q: What can adults do at Clemson University?
+A: The Cliffs' community pages point to Clemson for the Osher Lifelong Learning Institute, the South Carolina Botanical Garden and the Brooks Center for the performing arts. OLLI at Clemson describes itself as a membership community of nearly 1,100 people, with most members over 50, and says membership is open to anyone.
 Q: Do you publish school ratings?
-A: No. We do not publish ratings or test scores. Use the South Carolina Department of Education and the district for performance data.
+A: We do not publish ratings or test scores for individual schools. This page reports only district-wide results announced by the district. For performance data, use the South Carolina Department of Education's school report cards and the districts directly, and visit schools yourself.
 
-Sources: School District of Oconee County: About Us <https://www.sdoc.org/about-us-home>; School District of Oconee County: School zone locator (enter an address) <https://schoolchoice.sdoc.org/locator/>; School District of Pickens County: School Locator (district contact and address lookup) <https://www.pickens.k12.sc.us/page/school-locator>; The Cliffs at Keowee Springs <https://cliffsliving.com/community/the-cliffs-at-keowee-springs/>; The Cliffs at Keowee Falls <https://cliffsliving.com/community/the-cliffs-at-keowee-falls/>; The Cliffs at Keowee Vineyards <https://cliffsliving.com/community/the-cliffs-at-keowee-vineyards/>; The Lake Company: Cliffs at Keowee Vineyards (lists county); The Lake Company: Cliffs at Keowee Springs (lists county); The Lake Company: The Reserve at Lake Keowee (lists county); Oconee Economic Alliance: Keowee Key Property Owners Association (Salem, Oconee County)
+Sources (checked Dec 21, 2026): School District of Oconee County pages; School District of Pickens County pages; The Cliffs community pages; OLLI at Clemson; OSRM routing
 
 ## Lake Keowee property taxes (Oconee and Pickens counties)
 URL: https://keoweewaterfronthomes.com/lake-keowee-property-taxes/
@@ -2011,3 +2009,53 @@ Q: Are there special trout rules near Lake Keowee?
 A: Yes. From November 1 through May 14, SCDNR says it is unlawful to keep trout, and unlawful to use anything except single-hook artificial lures, on Eastatoe Creek from the backwaters of Lake Keowee upstream to S.C. Highway S-39-143 (Roy Jones Road) in Pickens County. Catch-and-release fishing is allowed.
 
 Sources (checked Dec 20, 2026): SCDNR Lake Keowee description and regulations; SC eRegulations freshwater limits (updated Aug 5, 2026); SCDNR records and license pricing
+
+## Septic, sewer and water on Lake Keowee lots: permits, setbacks and checks before you buy
+URL: https://keoweewaterfronthomes.com/lake-keowee-lots-septic-sewer-water/
+Updated: 2026-12-21
+
+Septic, sewer and water on Lake Keowee lots: without public or community sewer, SCDES approval and a septic permit come before a county building permit; $150 application; Permits to Construct good for five years; 75 feet from surface water and private wells; repair area of half the drainfield; backhoe pits above the Fall Line; Keowee Key owns and operates its own water and sewer utility.
+
+Q: Do I need a septic permit to build on a Lake Keowee lot?
+A: If the lot is not served by a public or community sewer system, yes. The South Carolina Department of Environmental Services (SCDES) says you must first obtain its approval and a permit to install a septic system, and that without this permit your county will not be able to issue a building permit. The septic requirement depends on whether the specific parcel is served by public or community sewer. For example, the Keowee Key fact sheet says the community owns and operates its own water and sewer utility.
+Q: How much does a septic permit application cost in South Carolina?
+A: SCDES lists an application fee of $150 for an onsite wastewater system. The application is submitted online through the SCDES ePermitting Portal with a copy of the property's plat or deed.
+Q: How far must a septic system be from the lake?
+A: SCDES Regulation 61-56 says no part of an onsite wastewater system, excluding solid pipes, may be placed within 75 linear feet of the mean high water elevation of an impounded or natural body of water. SCDES's land-buying tips list the same 75-foot separation from surface water. Some system types in Regulation 61-56 need 125 feet from non-tidal environmentally sensitive waters, a definition that includes lakes larger than 40 acres. Other separations listed by SCDES are 5 feet from buildings, 5 feet from a property line, 75 feet from a private well, 100 feet from a public well and 25 feet from a drainage ditch.
+Q: What does an SCDES site evaluation look at?
+A: SCDES says the inspector looks at soil type, the landscape and how the drainfield will be positioned, the number of bedrooms, and setbacks from wells, property lines, surface waters, buildings and drainage ditches. The site also needs room for a repair area sized to half the drainfield.
+Q: Why might a Lake Keowee lot need backhoe pits for the soil test?
+A: SCDES says that above the South Carolina Fall Line, inspectors have a higher chance of hitting rock, so sites above the Fall Line require backhoe pits for a soil evaluation. The applicant arranges for an operator to dig the pits as outlined in SCDES guidelines. Check the SCDES Fall Line map for the specific lot.
+Q: How long is a septic Permit to Construct good for?
+A: SCDES says Permits to Construct are good for five years. Renewing after five years, or changing an approved permit, requires a new application and the fee again.
+Q: What if a lot does not qualify for a conventional septic system?
+A: SCDES says that if a property does not meet conventional or alternative standards, one option is to work with a professional engineer and soil scientist to see whether it can support a specialized, engineered system. SCDES notes these systems can cost thousands of dollars more than a conventional system and may need greater separation distances, and that not all property is suitable for a septic system.
+Q: How do I find out whether a lot has public water or sewer?
+A: SCDES advises calling your local government before you buy land to determine water and sewer availability. SCDES says that if there is no public sewer you will need a septic system, and if there is no public water you will need a residential well; a community utility such as Keowee Key's can also provide water and sewer. Ask the seller, the community association and the utility what serves the lot, and get the answer in writing.
+
+Sources (checked Dec 21, 2026): SCDES septic permit, site inspection, Before You Buy Land and contact pages; SCDES Regulation 61-56; Keowee Key Fact Sheet; City of Seneca 2025 water quality report; Oconee County lake overlay district
+
+## Healthcare near Lake Keowee: Prisma Health Oconee Memorial, nearby hospitals and drive times
+URL: https://keoweewaterfronthomes.com/healthcare-near-lake-keowee/
+Updated: 2026-12-21
+
+Healthcare near Lake Keowee: Prisma Health Oconee Memorial Hospital in Seneca (since 1939, 169 licensed beds, emergency services, Primary Stroke Center); Baptist Easley, Greenville Memorial and AnMed; drive-time estimates from towns around the lake; $12 million Seneca cancer center expansion expected late 2027; planned 36-bed Seneca rehabilitation hospital.
+
+Q: What hospital is in the Lake Keowee area?
+A: Prisma Health Oconee Memorial Hospital at 298 Memorial Drive in Seneca is the hospital at the south end of the Lake Keowee area. On the east side of the lake, Baptist Easley Hospital can be a similar or shorter drive. Prisma says it has cared for residents of greater Oconee County since 1939 and lists 169 licensed general acute-care beds.
+Q: Does Oconee Memorial Hospital have an emergency department?
+A: Yes. Prisma Health lists emergency services and critical care among the hospital's services, and reports 56,820 Emergency Department visits in fiscal year 2025.
+Q: How far is the hospital from Keowee Key?
+A: An OpenStreetMap-based routing estimate run on December 21, 2026, without traffic, put the drive from the Keowee Key administration office in Salem to Prisma Health Oconee Memorial at about 21 minutes and 11.9 miles. Your own drive will depend on where your home is and on traffic.
+Q: Which hospital is closer from the Pickens County side of Lake Keowee?
+A: From the Sunset and Six Mile town centers on the east side, the same December 21, 2026 routing estimate put Prisma Health Baptist Easley Hospital at about 31 minutes from Sunset and about 30 minutes from Six Mile, compared with about 47 and 30 minutes to Oconee Memorial. Check the drive from the specific home.
+Q: Where is the major trauma and referral hospital for the region?
+A: Prisma Health says Greenville Memorial Hospital is the region's premier referral center and houses the area's only Level I adult and Level II pediatric trauma centers. The December 21, 2026 routing estimate put it about 63 minutes from the Keowee Key administration office.
+Q: Is cancer care available in Seneca?
+A: Yes. Prisma Health lists a Cancer Institute among Oconee Memorial's services. Prisma broke ground on April 13, 2026 on a $12 million expansion of Prisma Health Cancer Institute - Seneca that will grow it from about 11,000 to about 19,500 square feet; the new wing is expected to open in late 2027.
+Q: Is a rehabilitation hospital planned for Seneca?
+A: ClearSky Health announced on August 20, 2026 that it plans to build a 36-bed medical rehabilitation hospital in Seneca, S.C. The announcement did not give an opening date.
+Q: Is Oconee Memorial a stroke center?
+A: Prisma Health lists Primary Stroke Center certification for Oconee Memorial Hospital. Prisma Health Baptist Easley Hospital also lists Primary Stroke Center status, and Greenville Memorial lists a Comprehensive Stroke Center.
+
+Sources (checked Dec 21, 2026): Prisma Health hospital pages and news releases; AnMed Medical Center page; ClearSky Health announcement; OSRM routing
