@@ -2142,3 +2142,24 @@ Q: What fees continue after the initiation fee?
 A: The Cliffs' membership page says costs include initiation fees and monthly dues, plus property-related costs such as homeowners association fees, and that costs vary by membership type, residency status and the selected property. Our Cliffs membership summary lists monthly dues from the December 2026 schedule. Confirm current recurring fees with the club and the POA.
 Q: What Lake Keowee amenities can Valley members use?
 A: The Cliffs says one membership grants access to all seven communities, and it lists the Beach Club and marina facilities on Lake Keowee among the amenities included in both Golf and Active membership. That access is not the same as owning waterfront property or a private dock.
+
+---
+### /is-lake-keowee-safe/
+Title: Is Lake Keowee Safe? Water Quality, Oconee Nuclear Station, Wildlife, Boating Safety, and Winter Water Temps
+URL: https://keoweewaterfronthomes.com/is-lake-keowee-safe/
+Updated: 2026-12-23
+Summary: Evidence-backed buyer due-diligence guide covering Lake Keowee water quality and municipal drinking-water withdrawals (Greenville Water Witty Adkins 90 MGD plant, Seneca Light & Water 20 MGD plant, SCDES 1 meal/week advisory for Largemouth and Spotted Bass), Oconee Nuclear Station closed-loop cooling and NRC oversight (Feb 7, 2025 Final EIS for Subsequent License Renewal and REMP monitoring), Upstate wildlife (no known established American alligator breeding population per SCDNR management units; copperheads, timber rattlesnakes, black bears, coyotes), SCDNR boating rules (Act 74 boater education for boaters born after July 1, 2007; PFD rules), and winter cold-water shock (NWS 70°F threshold).
+
+---
+### /lake-keowee-vs-lake-murray-vs-lake-hartwell-docks/
+Title: Lake Keowee vs. Lake Murray vs. Lake Hartwell: Dock Permits, Shoreline Authorities, and Waterfront Rules Compared
+URL: https://keoweewaterfronthomes.com/lake-keowee-vs-lake-murray-vs-lake-hartwell-docks/
+Updated: 2026-12-23
+Summary: Side-by-side shoreline authority and dock permit comparison of Duke Energy (Lake Keowee, FERC Project No. 2503: 800 ft full pond, ~2–4 ft normal swing, 1,000 sq ft / 2-slip cap, $1,000 new dock permit fees, $500 transfer triggering inspection), Dominion Energy South Carolina (Lake Murray, FERC Project No. 516: 360 ft full pond, periodic drawdowns to ~350 ft including 350.8 ft / -9.2 ft on Dec 23, 2026, $250 dock permit fee, confirm transfer/compliance with Lake Management at 803-217-9221), and U.S. Army Corps of Engineers Savannah District (Lake Hartwell, 2020 SMP: 660 ft full pool, public federal land below monumented ~670 ft boundary, Green/Yellow/Red/Orange allocation zones, min. 75 ft shared boundary, 5-year permits NOT transferable and null/void at sale, grandfathered facilities removed at resale).
+
+---
+### /the-cliffs-at-glassy/
+Title: The Cliffs at Glassy Homes for Sale & Real Estate (Landrum, SC)
+URL: https://keoweewaterfronthomes.com/the-cliffs-at-glassy/
+Updated: 2026-12-23
+Summary: Upgraded community guide for The Cliffs at Glassy in Landrum, SC (Greenville County, original Cliffs community, 3,353 ft highest elevation, 75-mile clear-day views, 86°F summer / 51°F winter averages). Covers Tom Jackson par-72 mountaintop golf course (opened 1993, 3,651–6,747 yards, slope 111–155, rating 60.4–75.6), Glassy Chapel, Grand Clubhouse, Overlook Pavilion, 5,000 sq ft Wellness Center, Olympic-sized pool, lighted tennis/pickleball courts, advertised price ranges ($800,000–$4M+ homes, $100,000–$695,000+ homesites), mandatory POA vs. optional Cliffs Club membership (clarifying cross-community club access does not automatically include Lake Keowee private dock/slip rights), drive times, and pre-offer due-diligence checks.
