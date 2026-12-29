@@ -56,7 +56,8 @@
         company: val("company"),
         elapsedMs: Date.now() - opened,
         consent: true,
-        page: location.href, title: document.title, referrer: document.referrer
+        form: kind,
+        page: location.href, pagePath: location.pathname, title: document.title, referrer: document.referrer
       };
       if (kind === "valuation") { payload.form = "valuation"; payload.address = address; }
       fetch(endpoint, {
