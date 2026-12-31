@@ -52,7 +52,7 @@
       btn.textContent = "Sending...";
       var payload = {
         name: name, phone: phone, email: email,
-        timeline: timeline, message: val("message"),
+        timeline: timeline, message: (kind === "market-report" ? "Monthly Lake Keowee market report request. " : "") + val("message"),
         company: val("company"),
         elapsedMs: Date.now() - opened,
         consent: true,
@@ -68,7 +68,9 @@
         if (!r.ok) throw new Error("bad status");
         form.classList.add("done");
         var first = name.split(" ")[0];
-        var thanks = kind === "valuation"
+        var thanks = kind === "market-report"
+          ? "Thank you, " + first + ". Laura will send you the monthly Lake Keowee market report. You can also call or text her at (941) 204-1687."
+          : kind === "valuation"
           ? "Thank you, " + first + ". Laura will prepare a comparable-sales report for your home and be in touch shortly. You can also call or text her at (941) 204-1687."
           : "Thank you, " + first + ". Laura will send you new Lake Keowee listings and the relocation guide shortly. You can also call or text her at (941) 204-1687.";
         say(thanks, false);
